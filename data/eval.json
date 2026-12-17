@@ -1,0 +1,573 @@
+{
+  "ranAt": "2026-12-17T07:11:54.705Z",
+  "results": [
+    {
+      "label": "after 0 appeals",
+      "outcomesLearned": 0,
+      "total": 12,
+      "won": 3,
+      "errors": 0,
+      "recoveredInr": 384700,
+      "cases": [
+        {
+          "id": "CB-2001",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "prior_consultation"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the necessary clinical narrative, anatomical proof, and historical context to demonstrate that conservative treatment failed and surgery was medically necessary. While no specific claim IDs are available for Meridian Health Assurance, this combination is the standard approach for overturning medical necessity denials in neurosurgical cases."
+        },
+        {
+          "id": "CB-2002",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "prior_consultation",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide a comprehensive clinical argument by combining professional medical justification, proof of no prior history, and objective diagnostic evidence. This approach directly addresses the insurer's claim of an undisclosed pre-existing condition by demonstrating the acute nature of the patient's medical need. No specific past claim IDs were provided in the source text."
+        },
+        {
+          "id": "CB-2003",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "itemised_bill",
+            "implant_sticker"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential to prove that the charges were medically necessary, accurately billed, and commensurate with the complexity of the procedure. By providing clinical justification, billing transparency, and proof of device costs, you address the specific criteria for 'Reasonable and Customary' tariff denials. No specific past claim IDs were provided in the source text."
+        },
+        {
+          "id": "CB-2004",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "discharge_summary"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential to establish a clear clinical narrative that bridges the patient's symptoms with the necessity of the cardiac intervention. By providing objective imaging and a professional justification, the claim is anchored in empirical evidence. I have no specific records of prior claim IDs to reference for this insurer."
+        },
+        {
+          "id": "CB-2005",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "prior_consultation",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected because they shift the focus from the technical success of the procedure to the clinical necessity of the intervention. By providing objective diagnostic evidence and a longitudinal history of visual impairment, we directly address the insurer's denial of medical necessity. There are no specific past claim IDs available for Kaveri General Insurance in our database."
+        },
+        {
+          "id": "CB-2006",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected to provide a comprehensive clinical picture that addresses the payer's claim of lack of medical necessity. By combining expert clinical opinion, objective diagnostic evidence, and procedural confirmation, the appeal shifts the focus to the underlying medical urgency of the case. There are no specific past claim records available for Kaveri General Insurance to reference."
+        },
+        {
+          "id": "CB-2007",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "ot_notes",
+            "discharge_summary"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected because they provide the most comprehensive clinical evidence to prove medical necessity for lumbar disc surgery. By documenting the failure of conservative treatment and confirming intraoperative findings, they directly address the insurer's denial criteria. No specific past claim IDs were provided in the source text."
+        },
+        {
+          "id": "CB-2008",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "ot_notes",
+            "prior_consultation"
+          ],
+          "confidence": "high",
+          "rationale": "These documents establish that the femur fracture was an acute traumatic event rather than a chronic condition. By combining surgeon testimony, operative findings, and medical history, we effectively rebut the insurer's claim of non-disclosure. No specific past claim IDs were available for reference in this case."
+        },
+        {
+          "id": "CB-2009",
+          "approved": true,
+          "evidence": [
+            "itemised_bill",
+            "implant_sticker",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the necessary financial and clinical evidence to justify the costs incurred during the cataract surgery. By presenting the itemised bill, implant invoice, and detailed operation theatre notes, we can demonstrate that the charges reflect the actual resources and surgical complexity required for the patient's specific clinical needs. I have no specific prior case records or claim IDs to reference for this insurer."
+        },
+        {
+          "id": "CB-2010",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide a comprehensive clinical narrative, objective diagnostic proof, and procedural verification to establish medical necessity. No specific past claim IDs were provided in the source text to reference."
+        },
+        {
+          "id": "CB-2011",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "discharge_summary",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "These documents establish a clear medical timeline, formal clinical confirmation, and objective diagnostic evidence to refute the pre-existing disease assertion. As there are no specific recorded past appeals for Deccan Suraksha Health in the memory bank, this strategy relies on general best practices for medical necessity disputes."
+        },
+        {
+          "id": "CB-2012",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "itemised_bill",
+            "implant_sticker"
+          ],
+          "confidence": "medium",
+          "rationale": "These documents were selected to create a cohesive narrative of clinical necessity supported by objective cost evidence. By linking the surgeon's justification to the itemized costs and verifiable implant invoices, we demonstrate that the charges are reasonable despite exceeding standard tariffs. No specific past claim IDs were available for this payer."
+        }
+      ]
+    },
+    {
+      "label": "after 10 appeals",
+      "outcomesLearned": 10,
+      "total": 12,
+      "won": 3,
+      "errors": 0,
+      "recoveredInr": 459800,
+      "cases": [
+        {
+          "id": "CB-2001",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected because they directly address the clinical necessity of the surgery, which was lacking in previously rejected claims like CB-1007 and CB-1009. By combining the physician's justification with objective imaging and surgical notes, we create a robust case that mirrors successful strategies used in claims like CB-1004 and CB-1010."
+        },
+        {
+          "id": "CB-2002",
+          "approved": true,
+          "evidence": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential to prove the acute nature of the condition and refute the pre-existing disease claim. Successful past appeals, such as Claim CB-1010 and CB-1004, utilized these specific records to establish a clear clinical history and objective medical necessity, whereas relying solely on nursing charts has historically failed."
+        },
+        {
+          "id": "CB-2003",
+          "approved": true,
+          "evidence": [
+            "itemised_bill",
+            "ot_notes",
+            "implant_sticker"
+          ],
+          "confidence": "high",
+          "rationale": "The selection is based on the successful outcome of claim CB-1008, which prioritized itemized billing and surgical documentation. By including the itemized bill, operation theatre notes, and implant invoice, we provide the necessary clinical and financial evidence to justify the charges, avoiding the pitfalls seen in rejected claims CB-1005 and CB-1002."
+        },
+        {
+          "id": "CB-2004",
+          "approved": false,
+          "evidence": [
+            "lab_reports",
+            "policy_clause_letter",
+            "doctor_justification"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the necessary clinical, policy-based, and expert-justified evidence to prove medical necessity. This approach is based on the successful precedent of claim CB-1006, which was approved on 2026-06-27."
+        },
+        {
+          "id": "CB-2005",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "doctor_justification",
+            "lab_reports"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential to establish the medical history and clinical necessity of the cataract surgery. Providing this specific evidence aligns the appeal with the documentation profile of previously approved claims for Kaveri General Insurance."
+        },
+        {
+          "id": "CB-2006",
+          "approved": false,
+          "evidence": [
+            "policy_clause_letter",
+            "lab_reports",
+            "doctor_justification"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected because they align with the successful strategy used in claim CB-1006 to overturn a denial based on medical necessity. The combination of policy alignment, objective clinical data, and professional medical justification provides the strongest evidence to prove that inpatient care was required for the laparoscopic hernia repair."
+        },
+        {
+          "id": "CB-2007",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "doctor_justification",
+            "policy_clause_letter"
+          ],
+          "confidence": "high",
+          "rationale": "These documents establish a clear clinical progression and professional medical necessity for the lumbar disc surgery. By combining historical consultation records with a formal surgeon's justification and specific policy citations, we directly address the insurer's denial criteria."
+        },
+        {
+          "id": "CB-2008",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "ot_notes",
+            "prior_consultation"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected because they provide direct clinical evidence that the femur fracture was an acute traumatic event rather than a pre-existing condition. Historical data indicates that combining a formal doctor's justification with operative notes and baseline medical history is the most effective strategy for overturning this specific type of denial."
+        },
+        {
+          "id": "CB-2009",
+          "approved": true,
+          "evidence": [
+            "itemised_bill",
+            "implant_sticker",
+            "prior_consultation"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected because they provide a comprehensive audit trail for the payer to verify billing accuracy and clinical necessity. By linking the specific implant costs and the patient's historical consultation records to the itemised bill, we directly address the reasonable and customary tariff denial."
+        },
+        {
+          "id": "CB-2010",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "lab_reports"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected because they provide the essential clinical narrative and objective diagnostic data required to overturn a medical necessity denial. Previous appeals failed because they relied on administrative records like implant stickers and theatre notes rather than the clinical evidence needed to justify the procedure."
+        },
+        {
+          "id": "CB-2011",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "preop_imaging",
+            "discharge_summary"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected to prove the acute nature of the hernia and establish a clear clinical timeline. By providing objective evidence of the condition's onset, we directly refute the insurer's claim of a pre-existing disease, which was a failure point in previous unsuccessful appeals."
+        },
+        {
+          "id": "CB-2012",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "itemised_bill",
+            "implant_sticker"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are selected because they provide the necessary clinical and financial transparency to justify charges exceeding standard tariffs. Previous appeals failed due to insufficient documentation, so this strategy focuses on proving the medical necessity and actual costs of the implants used."
+        }
+      ]
+    },
+    {
+      "label": "after 20 appeals",
+      "outcomesLearned": 20,
+      "total": 12,
+      "won": 6,
+      "errors": 0,
+      "recoveredInr": 1201100,
+      "cases": [
+        {
+          "id": "CB-2001",
+          "approved": true,
+          "evidence": [
+            "discharge_summary",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected because they were instrumental in the successful approval of a similar claim on 2026-07-29. Conversely, previous attempts using different documentation, such as in claim CB-1007, resulted in rejections, confirming that this specific combination provides the necessary clinical evidence to overturn a 'not medically necessary' denial."
+        },
+        {
+          "id": "CB-2002",
+          "approved": true,
+          "evidence": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "This document set was successfully used in claim CB-1010 to refute an 'Undisclosed pre-existing disease' denial by establishing a clear clinical timeline. Unlike previous unsuccessful attempts like CB-1001, this combination provides the necessary evidence to prove the medical necessity of the procedure."
+        },
+        {
+          "id": "CB-2003",
+          "approved": true,
+          "evidence": [
+            "itemised_bill",
+            "ot_notes",
+            "implant_sticker"
+          ],
+          "confidence": "high",
+          "rationale": "Successful appeals like CB-1008 and CB-1011 demonstrate that Meridian Health Assurance prioritizes verifiable clinical and itemized documentation over general policy arguments. Including the itemized bill, operation theatre notes, and implant invoice provides the objective evidence necessary to justify the costs associated with the stent procedure."
+        },
+        {
+          "id": "CB-2004",
+          "approved": false,
+          "evidence": [
+            "lab_reports",
+            "discharge_summary",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "Analysis of successful appeals CB-1006 and CB-1019 shows that diagnostic evidence and discharge summaries are critical for approval. By including lab reports, the discharge summary, and pre-operative imaging, we provide the objective clinical foundation required by Kaveri General Insurance to establish medical necessity."
+        },
+        {
+          "id": "CB-2005",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "lab_reports",
+            "discharge_summary"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the objective clinical history and diagnostic evidence required by Kaveri General Insurance to prove medical necessity. This approach mirrors successful outcomes seen in claims CB-1019 and CB-1006, which prioritized comprehensive clinical records over subjective justifications."
+        },
+        {
+          "id": "CB-2006",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "discharge_summary",
+            "lab_reports"
+          ],
+          "confidence": "high",
+          "rationale": "Analysis of past successful claims like CB-1019 and CB-1006 demonstrates that clinical documentation is essential to overturn medical necessity denials. By providing the doctor's justification, discharge summary, and lab reports, we directly address the payer's requirement for objective clinical evidence."
+        },
+        {
+          "id": "CB-2007",
+          "approved": false,
+          "evidence": [
+            "discharge_summary",
+            "prior_consultation",
+            "doctor_justification"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected based on their success in overturning denials for similar Lumbar disc surgery claims, specifically claim CB-1019. Prior consultation records were also instrumental in the successful outcome of claim CB-1006, providing necessary proof of medical necessity."
+        },
+        {
+          "id": "CB-2008",
+          "approved": true,
+          "evidence": [
+            "prior_consultation",
+            "policy_clause_letter",
+            "lab_reports"
+          ],
+          "confidence": "high",
+          "rationale": "This specific combination of documents was successfully used in claim CB-1006 to secure approval for a femur fracture fixation. Conversely, other documentation sets used in claims CB-1014, CB-1018, and CB-1020 resulted in rejections, making this the most reliable strategy for your appeal."
+        },
+        {
+          "id": "CB-2009",
+          "approved": true,
+          "evidence": [
+            "implant_sticker",
+            "preop_imaging",
+            "itemised_bill"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide objective clinical and financial validation to counter the reasonable and customary tariff objection. This approach mirrors the successful strategy used in claim CB-1012, while avoiding the vague documentation that led to the rejection of claim CB-1018."
+        },
+        {
+          "id": "CB-2010",
+          "approved": false,
+          "evidence": [
+            "doctor_justification",
+            "preop_imaging",
+            "prior_consultation"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the necessary clinical narrative to prove medical necessity, which was proven effective in the successful appeal for claim CB-1016. Previous attempts using only nursing charts and implant stickers were unsuccessful for claim CB-1013, highlighting the need for formal clinical justification and objective imaging."
+        },
+        {
+          "id": "CB-2011",
+          "approved": false,
+          "evidence": [
+            "prior_consultation",
+            "discharge_summary",
+            "itemised_bill"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected because they provide the necessary clinical history and billing transparency required by Deccan Suraksha Health. This strategy mirrors the successful approach used in claim CB-1016, which proved more effective than the documentation used in the rejected claim CB-1003."
+        },
+        {
+          "id": "CB-2012",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "confidence": "high",
+          "rationale": "Historical data indicates that this specific combination of documents is the most effective strategy for overturning reasonable and customary tariff denials. Appeals that omitted these documents or relied on insufficient documentation were consistently rejected by the payer."
+        }
+      ]
+    },
+    {
+      "label": "after 40 appeals",
+      "outcomesLearned": 40,
+      "total": 12,
+      "won": 12,
+      "errors": 0,
+      "recoveredInr": 2408600,
+      "cases": [
+        {
+          "id": "CB-2001",
+          "approved": true,
+          "evidence": [
+            "discharge_summary",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "confidence": "high",
+          "rationale": "These specific documents are consistently associated with successful approvals for medical necessity denials based on historical data. Analysis of previous successful claims, such as CB-1025 and CB-1015, confirms that this combination provides the comprehensive clinical evidence required to substantiate hospital-level care."
+        },
+        {
+          "id": "CB-2002",
+          "approved": true,
+          "evidence": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "Successful appeals for Meridian Health Assurance, such as claim CB-1010, demonstrate that providing clinical history and procedural verification is more effective than general justifications. These specific documents establish the timeline of the condition and confirm medical necessity, which directly addresses the 'pre-existing disease' denial."
+        },
+        {
+          "id": "CB-2003",
+          "approved": true,
+          "evidence": [
+            "itemised_bill",
+            "ot_notes",
+            "nursing_chart"
+          ],
+          "confidence": "high",
+          "rationale": "Historical data from successful appeals like CB-1011 and CB-1008 demonstrates that providing a detailed clinical picture alongside itemized financial records is essential for overturning excess charge denials. These specific documents provide the necessary triad of clinical, procedural, and billing data required to justify the medical necessity and complexity of the coronary angioplasty."
+        },
+        {
+          "id": "CB-2004",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "nursing_chart",
+            "lab_reports"
+          ],
+          "confidence": "high",
+          "rationale": "Historical data from successful appeals, such as claim CB-1039, demonstrates that this specific combination of clinical documentation effectively overturns medical necessity denials. Prioritizing these documents provides the objective evidence of patient stability and clinical need required by Kaveri General Insurance to validate the procedure."
+        },
+        {
+          "id": "CB-2005",
+          "approved": true,
+          "evidence": [
+            "nursing_chart",
+            "ot_notes",
+            "doctor_justification"
+          ],
+          "confidence": "high",
+          "rationale": "These specific documents were successfully used to overturn a medical necessity denial in claim CB-1031. Including operation theatre notes alongside nursing records and the doctor's justification provides the clinical evidence required by Kaveri General Insurance to prove the necessity of the cataract procedure."
+        },
+        {
+          "id": "CB-2006",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "Successful appeals like claim CB-1031 demonstrate that combining a doctor's justification, nursing charts, and operative notes effectively proves medical necessity. Conversely, relying solely on lab reports or consultation records, as seen in rejected claims CB-1020 and CB-1035, fails to satisfy clinical reviewers."
+        },
+        {
+          "id": "CB-2007",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "nursing_chart",
+            "discharge_summary"
+          ],
+          "confidence": "high",
+          "rationale": "These documents provide the necessary clinical evidence to prove medical necessity, as demonstrated by the successful approval of Claim CB-1039. Conversely, relying on outpatient records or itemized bills has historically led to rejections in cases like CB-1014 and CB-1032."
+        },
+        {
+          "id": "CB-2008",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "lab_reports",
+            "policy_clause_letter"
+          ],
+          "confidence": "high",
+          "rationale": "Historical data from successful appeals CB-1037 and CB-1040 shows that these specific documents are essential for overturning pre-existing disease denials with Kaveri General Insurance. Providing clinical justification alongside contractual interpretation significantly increases the likelihood of claim approval."
+        },
+        {
+          "id": "CB-2009",
+          "approved": true,
+          "evidence": [
+            "preop_imaging",
+            "implant_sticker",
+            "itemised_bill"
+          ],
+          "confidence": "high",
+          "rationale": "These documents were selected based on the successful approval of claim CB-1012, which addressed similar concerns regarding reasonable and customary tariffs. By providing pre-operative imaging, the implant sticker, and an itemised bill, we establish both the medical necessity of the cataract surgery and the transparency of the associated costs."
+        },
+        {
+          "id": "CB-2010",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential because they provide the clinical context and objective evidence required to prove medical necessity. This specific combination was successfully used in claim CB-1034 to overturn a similar denial from Deccan Suraksha Health."
+        },
+        {
+          "id": "CB-2011",
+          "approved": true,
+          "evidence": [
+            "prior_consultation",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "confidence": "high",
+          "rationale": "These documents are essential to establish the patient's medical history and demonstrate the necessity of the procedure. This specific combination was instrumental in the successful approval of claims CB-1038 and CB-1021, effectively refuting the insurer's claim of an undisclosed pre-existing condition."
+        },
+        {
+          "id": "CB-2012",
+          "approved": true,
+          "evidence": [
+            "doctor_justification",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "confidence": "high",
+          "rationale": "Analysis of successful appeals for excess charges, such as claims CB-1016 and CB-1023, demonstrates that providing an itemised bill alongside a policy clause letter and a doctor's justification is highly effective. This specific combination directly addresses the payer's requirement for linking charges to tariff codes and policy justifications."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimBack</title>
+<style>
+  :root { --ink:#17252b; --muted:#5a6b72; --line:#d5dee1; --bg:#f3f6f6; --card:#fff; --accent:#0b6b61; --win:#12693a; --winbg:#e0f3e7; --loss:#a12a20; --lossbg:#fbe6e3; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 "Segoe UI",system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:1180px; margin:0 auto; padding:28px 20px 60px; }
+  header { display:flex; flex-wrap:wrap; gap:20px; justify-content:space-between; align-items:end; margin-bottom:22px; }
+  h1 { font-size:30px; line-height:1.1; margin:0 0 4px; } h2 { font-size:18px; margin:0; } h3 { font-size:14px; margin:18px 0 6px; }
+  p { margin:0; } .muted { color:var(--muted); font-size:14px; }
+  .scores { display:flex; flex-wrap:wrap; gap:12px 28px; } .scores b { display:block; font-size:26px; line-height:1.2; font-variant-numeric:tabular-nums; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:20px; min-width:0; }
+  .claim { display:grid; grid-template-columns:minmax(220px,1fr) 2fr; gap:24px; margin-bottom:18px; }
+  label { font-size:14px; font-weight:600; display:block; margin-bottom:6px; }
+  select, button { font:inherit; min-height:44px; border-radius:6px; padding:8px 14px; }
+  select { width:100%; border:1px solid #93a4aa; background:#fff; color:var(--ink); }
+  button { border:1px solid var(--accent); background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+  button.quiet { background:#fff; color:var(--accent); } button:disabled { opacity:.55; cursor:default; }
+  :focus-visible { outline:3px solid #e0a100; outline-offset:2px; }
+  #run { width:100%; margin-top:12px; }
+  dl { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px 20px; margin:0; } dt { font-size:13px; color:var(--muted); } dd { margin:0; font-weight:600; }
+  .pair { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
+  .verdict { margin:14px 0 0; padding:12px 14px; border-radius:6px; font-weight:600; } .won { background:var(--winbg); color:var(--win); } .lost { background:var(--lossbg); color:var(--loss); }
+  ul { margin:0; padding-left:20px; } details { margin-top:14px; } summary { cursor:pointer; font-weight:600; font-size:14px; min-height:28px; }
+  details li { font-size:14px; margin:6px 0; } .letter { white-space:pre-wrap; font-size:14px; margin-top:8px; }
+  .result { margin-top:12px; } .result .quiet { margin-top:16px; }
+  footer { margin-top:22px; }
+  @media (max-width:760px) { .claim, .pair { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1>ClaimBack</h1><p class="muted">Learns what each insurer really accepts, then wins the appeal.</p></div>
+    <div class="scores" id="scores"></div>
+  </header>
+  <section class="card claim">
+    <div><label for="claim">Denied claim</label><select id="claim"></select><button id="run" disabled>Appeal this claim</button></div>
+    <dl id="facts"></dl>
+  </section>
+  <section class="pair">
+    <article class="card"><h2>Without memory</h2><p class="muted">Same model and prompt, empty memory bank</p><div class="result" id="without" aria-live="polite"></div></article>
+    <article class="card"><h2>With Hindsight memory</h2><p class="muted" id="learned"></p><div class="result" id="with" aria-live="polite"></div></article>
+  </section>
+  <footer class="muted">Insurers, claims and decisions are synthetic. The agent never sees the insurers' rules, only past outcomes.</footer>
+</main>
+<script type="module">
+const $ = (id) => document.getElementById(id);
+const el = (tag, text, className) => { const n = document.createElement(tag); if (text) n.textContent = text; if (className) n.className = className; return n; };
+const inr = (n) => "₹" + n.toLocaleString("en-IN");
+let state, runId = 0;
+
+async function api(path, body) {
+  const r = await fetch(path, body && { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error);
+  return data;
+}
+const current = () => state.claims.find((c) => c.id === $("claim").value);
+
+function showClaim() {
+  runId++;
+  const c = current(), L = state.labels;
+  const rows = [["Insurer", L.payers[c.payer]], ["Denial reason", L.reasons[c.reason]], ["Procedure", c.procedure], ["Amount at stake", inr(c.amountInr)], ["Appeal date", c.appealDate], ["Documents on file", c.availableEvidence.length + " (3 can be attached)"]];
+  $("facts").replaceChildren(...rows.map(([k, v]) => { const d = el("div"); d.append(el("dt", k), el("dd", v)); return d; }));
+  for (const id of ["without", "with"]) $(id).replaceChildren(el("p", "Not appealed yet.", "muted"));
+  $("run").disabled = false;
+}
+
+function showResult(box, claim, { strategy, decision }, memory) {
+  const list = el("ul"); list.append(...strategy.evidence.map((e) => el("li", state.labels.evidence[e])));
+  const letter = el("details"); letter.append(el("summary", "Appeal letter"), el("p", strategy.appealLetter, "letter"));
+  box.replaceChildren(
+    el("p", decision.approved ? `Approved: ${inr(claim.amountInr)} recovered` : `Rejected: ${inr(claim.amountInr)} lost`, "verdict " + (decision.approved ? "won" : "lost")),
+    el("h3", "Documents attached"), list,
+    el("h3", `Why (${strategy.confidence} confidence)`), el("p", strategy.rationale), letter);
+  if (!memory) return;
+  const used = el("details"), items = el("ul");
+  items.append(...strategy.basedOn.map((m) => el("li", m.text)));
+  used.append(el("summary", `Memories used (${strategy.basedOn.length})`), items);
+  const save = el("button", "Remember this outcome", "quiet");
+  save.onclick = async () => {
+    save.disabled = true;
+    try { await api("/api/remember", { claimId: claim.id, evidence: strategy.evidence }); save.textContent = "Sent to memory"; }
+    catch (e) { save.disabled = false; save.textContent = "Could not save. Try again"; }
+  };
+  box.append(used, save);
+}
+
+async function run() {
+  const id = ++runId, claim = current();
+  $("run").disabled = true;
+  await Promise.all([["without", false], ["with", true]].map(async ([box, memory]) => {
+    $(box).replaceChildren(el("p", memory ? "Recalling past appeals…" : "Planning the appeal…", "muted"));
+    try { const r = await api("/api/appeal", { claimId: claim.id, memory }); if (id === runId) showResult($(box), claim, r, memory); }
+    catch (e) { if (id === runId) $(box).replaceChildren(el("p", e.message, "verdict lost")); }
+  }));
+  if (id === runId) $("run").disabled = false;
+}
+
+try {
+  state = await api("/api/state");
+  $("claim").append(...state.claims.map((c) => { const o = el("option", `${c.id} · ${state.labels.payers[c.payer]} · ${inr(c.amountInr)}`); o.value = c.id; return o; }));
+  $("learned").textContent = `${state.historyCount} past appeals, ${state.stats.observation ?? 0} observations formed`;
+  for (const r of state.evaluation?.results ?? []) { const d = el("div"); d.append(el("b", `${r.won}/${r.total}`), el("span", `won ${r.label}`, "muted")); $("scores").append(d); }
+  $("claim").onchange = showClaim; $("run").onclick = run; showClaim();
+} catch (e) { $("facts").replaceChildren(el("p", "Could not load claims. Check the server and reload.")); }
+</script>
+</body>
+</html>

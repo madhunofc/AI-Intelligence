@@ -1,0 +1,28 @@
+{
+    "name":  "claimback",
+    "version":  "0.1.0",
+    "private":  true,
+    "type":  "module",
+    "description":  "An insurance denial agent that learns each payer\u0027s unwritten rules, using Hindsight memory.",
+    "engines":  {
+                    "node":  "\u003e=24"
+                },
+    "dependencies":  {
+                         "@band-ai/sdk":  "^4.0.1",
+                         "@vectorize-io/hindsight-client":  "^1.3.2"
+                     },
+    "devDependencies":  {
+                            "@types/node":  "^26.6.12",
+                            "typescript":  "^7.0.2"
+                        },
+    "scripts":  {
+                    "generate":  "node scripts/generate-data.ts",
+                    "seed":  "node --env-file=.env scripts/seed.ts",
+                    "eval":  "node --env-file=.env scripts/eval.ts",
+                    "start":  "node --env-file=.env src/server.ts",
+                    "test":  "node --test",
+                    "typecheck":  "tsc --noEmit",
+                    "band":  "node --env-file=.env scripts/band.ts",
+                    "eval:review":  "node --env-file=.env scripts/eval-review.ts"
+                }
+}

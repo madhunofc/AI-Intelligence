@@ -1,0 +1,535 @@
+{
+  "ranAt": "2026-12-17T07:07:58.142Z",
+  "results": [
+    {
+      "label": "held-out",
+      "total": 12,
+      "errors": [],
+      "wonBefore": 12,
+      "wonAfter": 12,
+      "objections": 0,
+      "cases": [
+        {
+          "id": "CB-2001",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1025 (2026-09-22) and CB-1015 (2026-07-29).",
+          "before": [
+            "preop_imaging",
+            "nursing_chart",
+            "discharge_summary"
+          ],
+          "after": [
+            "preop_imaging",
+            "nursing_chart",
+            "discharge_summary"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2002",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1010 (2026-07-08) and CB-1004 (2026-06-17).",
+          "before": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "after": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2003",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1011 (2026-07-15) and CB-1008 (2026-07-07).",
+          "before": [
+            "itemised_bill",
+            "ot_notes",
+            "nursing_chart"
+          ],
+          "after": [
+            "itemised_bill",
+            "ot_notes",
+            "nursing_chart"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2004",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "lab_reports"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "lab_reports"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2005",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2006",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "lab_reports"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "lab_reports"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2007",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2008",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1040 (2026-11-23) and CB-1037 (2026-11-14).",
+          "before": [
+            "doctor_justification",
+            "lab_reports",
+            "policy_clause_letter"
+          ],
+          "after": [
+            "doctor_justification",
+            "lab_reports",
+            "policy_clause_letter"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2009",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1022 (2026-08-18) and CB-1012 (2026-07-18).",
+          "before": [
+            "preop_imaging",
+            "implant_sticker",
+            "discharge_summary"
+          ],
+          "after": [
+            "preop_imaging",
+            "implant_sticker",
+            "discharge_summary"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2010",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1034 (2026-10-25) and CB-1024 (2026-09-09).",
+          "before": [
+            "doctor_justification",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2011",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1038 (2026-11-19) and CB-1021 (2026-08-14).",
+          "before": [
+            "nursing_chart",
+            "prior_consultation",
+            "policy_clause_letter"
+          ],
+          "after": [
+            "nursing_chart",
+            "prior_consultation",
+            "policy_clause_letter"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-2012",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1023 (2026-09-01) and CB-1016 (2026-07-29).",
+          "before": [
+            "doctor_justification",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "after": [
+            "doctor_justification",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        }
+      ]
+    },
+    {
+      "label": "validation",
+      "total": 18,
+      "errors": [],
+      "wonBefore": 18,
+      "wonAfter": 18,
+      "objections": 0,
+      "cases": [
+        {
+          "id": "CB-3001",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1025 (2026-09-22) and CB-1015 (2026-07-29).",
+          "before": [
+            "preop_imaging",
+            "nursing_chart",
+            "discharge_summary"
+          ],
+          "after": [
+            "preop_imaging",
+            "nursing_chart",
+            "discharge_summary"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3002",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1025 (2026-09-22) and CB-1015 (2026-07-29).",
+          "before": [
+            "prior_consultation",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "after": [
+            "prior_consultation",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3003",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1010 (2026-07-08) and CB-1004 (2026-06-17).",
+          "before": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "after": [
+            "prior_consultation",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3004",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1010 (2026-07-08) and CB-1004 (2026-06-17).",
+          "before": [
+            "prior_consultation",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "after": [
+            "prior_consultation",
+            "nursing_chart",
+            "preop_imaging"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3005",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1011 (2026-07-15) and CB-1008 (2026-07-07).",
+          "before": [
+            "itemised_bill",
+            "ot_notes",
+            "doctor_justification"
+          ],
+          "after": [
+            "itemised_bill",
+            "ot_notes",
+            "doctor_justification"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3006",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1011 (2026-07-15) and CB-1008 (2026-07-07).",
+          "before": [
+            "itemised_bill",
+            "ot_notes",
+            "nursing_chart"
+          ],
+          "after": [
+            "itemised_bill",
+            "ot_notes",
+            "nursing_chart"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3007",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3008",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1039 (2026-11-20) and CB-1031 (2026-10-15).",
+          "before": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3009",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1040 (2026-11-23) and CB-1037 (2026-11-14).",
+          "before": [
+            "doctor_justification",
+            "lab_reports",
+            "policy_clause_letter"
+          ],
+          "after": [
+            "doctor_justification",
+            "lab_reports",
+            "policy_clause_letter"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3010",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1040 (2026-11-23) and CB-1037 (2026-11-14).",
+          "before": [
+            "policy_clause_letter",
+            "lab_reports",
+            "preop_imaging"
+          ],
+          "after": [
+            "policy_clause_letter",
+            "lab_reports",
+            "preop_imaging"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3011",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1022 (2026-08-18) and CB-1012 (2026-07-18).",
+          "before": [
+            "doctor_justification",
+            "preop_imaging",
+            "implant_sticker"
+          ],
+          "after": [
+            "doctor_justification",
+            "preop_imaging",
+            "implant_sticker"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3012",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1022 (2026-08-18) and CB-1012 (2026-07-18).",
+          "before": [
+            "implant_sticker",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "after": [
+            "implant_sticker",
+            "itemised_bill",
+            "policy_clause_letter"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3013",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1034 (2026-10-25) and CB-1024 (2026-09-09).",
+          "before": [
+            "doctor_justification",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "after": [
+            "doctor_justification",
+            "lab_reports",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3014",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1034 (2026-10-25) and CB-1024 (2026-09-09).",
+          "before": [
+            "doctor_justification",
+            "ot_notes",
+            "preop_imaging"
+          ],
+          "after": [
+            "doctor_justification",
+            "ot_notes",
+            "preop_imaging"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3015",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1038 (2026-11-19) and CB-1021 (2026-08-14).",
+          "before": [
+            "prior_consultation",
+            "nursing_chart",
+            "doctor_justification"
+          ],
+          "after": [
+            "prior_consultation",
+            "nursing_chart",
+            "doctor_justification"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3016",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1038 (2026-11-19) and CB-1021 (2026-08-14).",
+          "before": [
+            "prior_consultation",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "after": [
+            "prior_consultation",
+            "nursing_chart",
+            "ot_notes"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3017",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1023 (2026-09-01) and CB-1016 (2026-07-29).",
+          "before": [
+            "doctor_justification",
+            "policy_clause_letter",
+            "itemised_bill"
+          ],
+          "after": [
+            "doctor_justification",
+            "policy_clause_letter",
+            "itemised_bill"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        },
+        {
+          "id": "CB-3018",
+          "objected": false,
+          "comment": "The plan has the documents shared by the latest approvals, CB-1023 (2026-09-01) and CB-1016 (2026-07-29).",
+          "before": [
+            "itemised_bill",
+            "policy_clause_letter",
+            "prior_consultation"
+          ],
+          "after": [
+            "itemised_bill",
+            "policy_clause_letter",
+            "prior_consultation"
+          ],
+          "wonBefore": true,
+          "wonAfter": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1698 @@
+{
+  "history": [
+    {
+      "id": "CB-1001",
+      "appealDate": "2026-06-03",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 63000,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "doctor_justification",
+        "discharge_summary"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1002",
+      "appealDate": "2026-06-12",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 309700,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "doctor_justification",
+        "implant_sticker",
+        "policy_clause_letter"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1003",
+      "appealDate": "2026-06-15",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 159050,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "implant_sticker",
+        "policy_clause_letter",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1004",
+      "appealDate": "2026-06-17",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 329350,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "itemised_bill",
+        "nursing_chart"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1005",
+      "appealDate": "2026-06-25",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 394000,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "itemised_bill",
+        "lab_reports",
+        "policy_clause_letter"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1006",
+      "appealDate": "2026-06-27",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 143500,
+      "availableEvidence": [
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "policy_clause_letter",
+        "lab_reports"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1007",
+      "appealDate": "2026-06-28",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 291650,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "ot_notes",
+        "prior_consultation"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1008",
+      "appealDate": "2026-07-07",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 366050,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "discharge_summary",
+        "itemised_bill",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1009",
+      "appealDate": "2026-07-08",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 220950,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "lab_reports",
+        "discharge_summary"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1010",
+      "appealDate": "2026-07-08",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 91800,
+      "availableEvidence": [
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "lab_reports",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1011",
+      "appealDate": "2026-07-15",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 95850,
+      "availableEvidence": [
+        "discharge_summary",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "ot_notes",
+        "itemised_bill"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1012",
+      "appealDate": "2026-07-18",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 43700,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "preop_imaging",
+        "doctor_justification",
+        "implant_sticker"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1013",
+      "appealDate": "2026-07-19",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 366950,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "implant_sticker",
+        "nursing_chart",
+        "prior_consultation"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1014",
+      "appealDate": "2026-07-21",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 307350,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "ot_notes",
+        "policy_clause_letter"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1015",
+      "appealDate": "2026-07-29",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 409800,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "discharge_summary",
+        "nursing_chart",
+        "preop_imaging"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1016",
+      "appealDate": "2026-07-29",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 112250,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "doctor_justification",
+        "policy_clause_letter",
+        "itemised_bill"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1017",
+      "appealDate": "2026-08-07",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 246000,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "lab_reports",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1018",
+      "appealDate": "2026-08-09",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 263450,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "discharge_summary",
+        "policy_clause_letter"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1019",
+      "appealDate": "2026-08-13",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 220850,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "prior_consultation"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1020",
+      "appealDate": "2026-08-14",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 77000,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "lab_reports",
+        "doctor_justification"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1021",
+      "appealDate": "2026-08-14",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 200400,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1022",
+      "appealDate": "2026-08-18",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 293000,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "policy_clause_letter",
+        "implant_sticker"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1023",
+      "appealDate": "2026-09-01",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 220500,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "prior_consultation",
+        "itemised_bill"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1024",
+      "appealDate": "2026-09-09",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 355150,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "doctor_justification",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1025",
+      "appealDate": "2026-09-22",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 136850,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "nursing_chart",
+        "preop_imaging"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1026",
+      "appealDate": "2026-09-25",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 278650,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "discharge_summary",
+        "ot_notes",
+        "itemised_bill"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1027",
+      "appealDate": "2026-10-04",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 215550,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "doctor_justification",
+        "nursing_chart",
+        "implant_sticker"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1028",
+      "appealDate": "2026-10-11",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 193550,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "lab_reports",
+        "discharge_summary",
+        "doctor_justification"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1029",
+      "appealDate": "2026-10-14",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 159500,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "preop_imaging",
+        "policy_clause_letter",
+        "discharge_summary"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1030",
+      "appealDate": "2026-10-14",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 209950,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "implant_sticker",
+        "itemised_bill",
+        "prior_consultation"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1031",
+      "appealDate": "2026-10-15",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 86750,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "ot_notes",
+        "doctor_justification"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1032",
+      "appealDate": "2026-10-18",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 357500,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "lab_reports",
+        "prior_consultation",
+        "itemised_bill"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1033",
+      "appealDate": "2026-10-20",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 286400,
+      "availableEvidence": [
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "preop_imaging",
+        "doctor_justification",
+        "implant_sticker"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1034",
+      "appealDate": "2026-10-25",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 89550,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "lab_reports",
+        "doctor_justification",
+        "ot_notes"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1035",
+      "appealDate": "2026-11-01",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 43850,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "prior_consultation",
+        "doctor_justification",
+        "implant_sticker"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1036",
+      "appealDate": "2026-11-03",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 289800,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "preop_imaging",
+        "nursing_chart",
+        "doctor_justification"
+      ],
+      "decision": {
+        "approved": false,
+        "remark": "Appeal rejected. Documents submitted do not sufficiently support the claim."
+      }
+    },
+    {
+      "id": "CB-1037",
+      "appealDate": "2026-11-14",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 236550,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "policy_clause_letter",
+        "prior_consultation",
+        "lab_reports"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1038",
+      "appealDate": "2026-11-19",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 257100,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "implant_sticker",
+        "prior_consultation"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1039",
+      "appealDate": "2026-11-20",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 295850,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "nursing_chart",
+        "doctor_justification",
+        "lab_reports"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    },
+    {
+      "id": "CB-1040",
+      "appealDate": "2026-11-23",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 267800,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ],
+      "submittedEvidence": [
+        "doctor_justification",
+        "lab_reports",
+        "policy_clause_letter"
+      ],
+      "decision": {
+        "approved": true,
+        "remark": "Appeal accepted. Claim approved for settlement."
+      }
+    }
+  ],
+  "heldOut": [
+    {
+      "id": "CB-2001",
+      "appealDate": "2026-12-10",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 227250,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-2002",
+      "appealDate": "2026-12-13",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 94200,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-2003",
+      "appealDate": "2026-12-01",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 323800,
+      "availableEvidence": [
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2004",
+      "appealDate": "2026-12-01",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 333450,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2005",
+      "appealDate": "2026-12-14",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 81500,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-2006",
+      "appealDate": "2026-12-07",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 159850,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2007",
+      "appealDate": "2026-12-06",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 246850,
+      "availableEvidence": [
+        "discharge_summary",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2008",
+      "appealDate": "2026-12-06",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 146600,
+      "availableEvidence": [
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2009",
+      "appealDate": "2026-12-04",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 41800,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-2010",
+      "appealDate": "2026-12-08",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 248700,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-2011",
+      "appealDate": "2026-12-11",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 137150,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-2012",
+      "appealDate": "2026-12-12",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 367450,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "id": "CB-3001",
+      "appealDate": "2026-12-07",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 354450,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-3002",
+      "appealDate": "2026-12-05",
+      "payer": "meridian",
+      "reason": "not_medically_necessary",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 134600,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3003",
+      "appealDate": "2026-12-09",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 233100,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3004",
+      "appealDate": "2026-12-01",
+      "payer": "meridian",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 168250,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-3005",
+      "appealDate": "2026-12-13",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 196200,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3006",
+      "appealDate": "2026-12-02",
+      "payer": "meridian",
+      "reason": "excess_charges",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 217000,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3007",
+      "appealDate": "2026-12-11",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 46450,
+      "availableEvidence": [
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3008",
+      "appealDate": "2026-12-08",
+      "payer": "kaveri",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 190800,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3009",
+      "appealDate": "2026-12-08",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 235350,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3010",
+      "appealDate": "2026-12-08",
+      "payer": "kaveri",
+      "reason": "pre_existing_disease",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 148450,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3011",
+      "appealDate": "2026-12-09",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Femur fracture fixation",
+      "department": "Orthopaedics",
+      "amountInr": 167550,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-3012",
+      "appealDate": "2026-12-14",
+      "payer": "kaveri",
+      "reason": "excess_charges",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 336200,
+      "availableEvidence": [
+        "discharge_summary",
+        "lab_reports",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3013",
+      "appealDate": "2026-12-05",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 289350,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "prior_consultation"
+      ]
+    },
+    {
+      "id": "CB-3014",
+      "appealDate": "2026-12-01",
+      "payer": "deccan",
+      "reason": "not_medically_necessary",
+      "procedure": "Lumbar disc surgery",
+      "department": "Neurosurgery",
+      "amountInr": 215650,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3015",
+      "appealDate": "2026-12-07",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Cataract surgery with intraocular lens",
+      "department": "Ophthalmology",
+      "amountInr": 79900,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-3016",
+      "appealDate": "2026-12-05",
+      "payer": "deccan",
+      "reason": "pre_existing_disease",
+      "procedure": "Coronary angioplasty with stent",
+      "department": "Cardiology",
+      "amountInr": 350750,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart"
+      ]
+    },
+    {
+      "id": "CB-3017",
+      "appealDate": "2026-12-05",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Total knee replacement",
+      "department": "Orthopaedics",
+      "amountInr": 298650,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "doctor_justification",
+        "itemised_bill",
+        "implant_sticker",
+        "ot_notes",
+        "policy_clause_letter"
+      ]
+    },
+    {
+      "id": "CB-3018",
+      "appealDate": "2026-12-11",
+      "payer": "deccan",
+      "reason": "excess_charges",
+      "procedure": "Laparoscopic hernia repair with mesh",
+      "department": "General Surgery",
+      "amountInr": 157350,
+      "availableEvidence": [
+        "discharge_summary",
+        "preop_imaging",
+        "lab_reports",
+        "itemised_bill",
+        "ot_notes",
+        "prior_consultation",
+        "nursing_chart",
+        "policy_clause_letter"
+      ]
+    }
+  ]
+}
