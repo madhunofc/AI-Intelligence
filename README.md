@@ -2,6 +2,10 @@
 
 Hospitals lose money on insurance denials because each insurer has unwritten habits about which documents it accepts. ClaimBack learns those habits from past appeal outcomes using [Hindsight](https://github.com/vectorize-io/hindsight) and picks the evidence that wins.
 
+Built by Madhu and S.
+
+![The same claim appealed twice: rejected without memory, approved with Hindsight memory](docs/images/claimback-results.png)
+
 ## Result
 
 Twelve unseen claims, same model and prompt. Only the number of remembered appeals changes:
@@ -26,6 +30,10 @@ Insurers, claims and decisions are **synthetic**. This shows that the agent lear
 3. **Reflect:** for a new claim, the agent weighs that insurer's past wins and losses, favours recent ones, and returns a structured plan with the memories it used.
 4. **Repeat:** the new outcome goes back into memory.
 
+![Hindsight dashboard showing 19.4K tokens retained and 332 reflect calls](docs/images/hindsight-usage.png)
+
+One week of use. We call `reflect`, which looks up memories itself, so standalone Recall shows zero.
+
 ```
 denied claim -> strategist.ts -> Hindsight reflect -> evidence + letter
                                       ^                     |
@@ -42,6 +50,14 @@ person -> Strategist -> Reviewer -> Strategist -> files the appeal, remembers th
 ```
 
 The Reviewer recalls past cases from Hindsight, then plain code checks which documents the two latest approvals shared. It can send a plan back once.
+
+![The Strategist proposes a plan, the Reviewer approves it, and the result is reported](docs/images/band-conversation.png)
+
+Text from a real run in our Band room, laid out for reading. The appeal letter is left out.
+
+![Band Desktop showing five library agents](docs/images/band-desktop.png)
+
+Band Desktop with ready-made library agents installed. ClaimBack's own two agents connect through the Band SDK, so they aren't in this list.
 
 Our first Reviewer left that comparison to the model and made results worse (11/12 fell to 10/12), because it treated a document seen in one past win as required. The current one left all 30 winning plans alone and corrected both losing plans we gave it.
 
