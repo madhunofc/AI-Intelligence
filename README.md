@@ -6,14 +6,16 @@ Hospitals lose money on insurance denials because each insurer has unwritten hab
 
 Twelve unseen claims, same model and prompt. Only the number of remembered appeals changes:
 
-| Past appeals remembered | Won, run 1 | Won, run 2 | Recovered, run 2 |
-|---|---|---|---|
-| 0 | 2 / 12 | 3 / 12 | ₹3,84,700 |
-| 10 | 3 / 12 | 3 / 12 | ₹4,59,800 |
-| 20 | 5 / 12 | 6 / 12 | ₹12,01,100 |
-| 40 | 11 / 12 | 12 / 12 | ₹24,08,600 |
+| Past appeals remembered | Won, run 1 | Won, run 2 | Won, run 3 | Recovered, run 3 |
+|---|---|---|---|---|
+| 0 | 2 / 12 | 3 / 12 | 3 / 12 | ₹3,84,700 |
+| 10 | 3 / 12 | 3 / 12 | 3 / 12 | ₹4,59,800 |
+| 20 | 5 / 12 | 6 / 12 | 5 / 12 | ₹10,54,500 |
+| 40 | 11 / 12 | 12 / 12 | 12 / 12 | ₹24,08,600 |
 
-Between the runs we made the agent retry with a reason when its output fails a check. With full memory it also won 18 of 18 further claims, which were created after the agent was designed.
+Two things changed between runs. After run 1, the agent retries with a reason when its output fails a check. After run 2, letters are written as the hospital, not the patient. Run 3 also rebuilt the memory from scratch. `data/eval.json` holds run 3.
+
+With full memory the run 2 agent also won 18 of 18 further claims, which were created after it was designed.
 
 Insurers, claims and decisions are **synthetic**. This shows that the agent learns hidden rules from outcomes. It does not predict real-world win rates. Four of the twelve claims test one scenario: an insurer that silently changes its rules in October, so that old winning evidence starts to fail.
 
@@ -36,14 +38,14 @@ denied claim -> strategist.ts -> Hindsight reflect -> evidence + letter
 ## Two agents in a Band room
 
 ```
-person -> @Strategist -> @Reviewer -> @Strategist -> files the appeal, remembers the outcome
+person -> Strategist -> Reviewer -> Strategist -> files the appeal, remembers the outcome
 ```
 
 The Reviewer recalls past cases from Hindsight, then plain code checks which documents the two latest approvals shared. It can send a plan back once.
 
 Our first Reviewer left that comparison to the model and made results worse (11/12 fell to 10/12), because it treated a document seen in one past win as required. The current one left all 30 winning plans alone and corrected both losing plans we gave it.
 
-To run it, create two remote agents in Band, `Strategist` and `Reviewer`, and put their IDs and keys in `.env`. Run `npm run band`, add both to a room and send `@Strategist appeal CB-2004`.
+To run it, open **Agents > Connect remote agent** in Band, create `ClaimBack Strategist` and `ClaimBack Reviewer`, and put their IDs and keys in `.env`. Run `npm run band`, add both to a room and send `@ClaimBack Strategist appeal CB-2004`.
 
 ## Run it
 

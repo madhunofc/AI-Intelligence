@@ -30,7 +30,7 @@ ${documents}
 The payer portal accepts at most ${MAX_ATTACHMENTS} attachments. Choose the ${MAX_ATTACHMENTS} document ids most likely to get this appeal approved.
 If you remember past appeals to this payer for this denial reason, work out which documents separate approved from rejected appeals. If results changed over time, trust the most recent ones.
 If you have no relevant memories, use general knowledge of insurance appeals and say so. Never invent past cases.
-Only cite documents you attach in the letter.${
+Write the letter from the hospital's billing desk to the payer, about "the patient". Never write as the patient. Only cite documents you attach.${
     revision
       ? `
 
